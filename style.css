@@ -1,0 +1,69 @@
+body {
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+    background-color: bisque;
+}
+
+#contact {
+    text-align: center;
+    color: blueviolet;
+}
+
+.image-border {
+    margin-left: 500px;
+}
+
+#prayer {
+    text-align: center;
+}
+
+#retreat {
+    text-align: center;
+}
+
+#bring {
+    text-align: center;
+    padding-left: 330px;
+    padding-right: 330px; 
+    color: blueviolet;
+}
+
+#ul {
+    text-align: center;
+    padding-left: 320px;
+    padding-right: 330px;
+    width: 250px;
+    text-emphasis-color: red;
+}
+
+#write {
+    text-align: center;
+    color: blueviolet;
+}
+
+#phone {
+    text-align: center;
+    color: blueviolet;
+}
+
+#info {
+    text-align: center;
+    color: blueviolet;
+}
+
+#ride {
+    text-align: center;
+    color: blueviolet;
+}
+
+#unique {
+    font-weight: bold;
+}
+
+.highlight {
+    font-size: larger;
+}
+
+.presence {
+    color: brown;
+}
